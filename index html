@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programmer in a Box</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="programmer-box">
+        <div class="window-bar" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <div class="content">
+            <p class="label">inside the box</p>
+            <h1>Programmer in a Box</h1>
+            <p class="description">A focused space for building ideas, solving problems, and turning lines of code into something real.</p>
+        </div>
+    </main>
+</body>
+</html>
